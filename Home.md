@@ -39,6 +39,9 @@ Lisäksi tarvitaan vielä erillinen fyysinen osoite, jota kutsutaan **MAC-osoitt
    
 ```
 
+![LuokanVerkko](https://github.com/user-attachments/assets/9d0865dc-d043-4e5a-981d-b3ed651aa013)
+
+
 ## IPv4-Osoitteet
 IPv4 osoitteessa on 32 bittiä. Osoite koostuu koneosasta (host) ja verkko-osasta (network). Teoriassa verkko-osassa voi olla 1-31 bittiä, mutta käytännössä raja yleensä vedetään 8 bitin välein, jolloin puhutaan  **luokallisista** (Class Based) osoitteista.
 Reitittimissä ja operaattoreiden asiakasverkoissa käytetään yleensä **luokattomia** (Clasless Inter Domain Routing) osoitteita, joissa maski määritellään tarpeen mukaan.
@@ -55,8 +58,20 @@ Näiden  lisäksi on myös D- ja E-luokka. Ne eivät kuitenkaan ota kantaa verkk
 
 D-Luokka on ryhmäosoitteita varten (multicast group). Osoitteen alkuosa (ensimmäinen oktetti) on väliltä 224 - 239.
 
-E- Luokka (Experimental) on tarkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokolia.
+E- Luokka (Experimental), johon loput osositteet kuuluvat, on tarkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokolia.
 
 ### Luokattomat osoitteet
 Luokallisia osoitteita käyttäessä konemäärät ovat joko liian suuria tai liian pieniä. Suuret osoitesarjat ( A- ja B-luokat ) voidaan jakaan pienempiin osiin, jolloin puhutaan aliverkottamisesta (subnetting) tai pieniä osoitesarjoja voi yhdistää suuremmaksi verkoksi yliverkottamalla (supernetting).
+
+Esimerkiksi jaetaan A-luokka kahdeksi n. 8 miljoonan koneen verkoksi:
+
+Alkuperäinen A-luokka `10.0.0.0/8` 16 miljoonaa konetta. Desimaalimaski on 255.0.0.0 (255 on binäärilukuna 11111111 eli 8 kpl 1-bittejä.)
+
+Jaetaan verkko kahtia lisäämällä maskiin 1 bitti `10.0.0.0./9` ja uusi desimaalimaski on `255.128.0.0`
+
+`11111111 00000000 00000000 00000000` on 8 bitin maski ja desimaaliesityksenä `255.0.0.0`
+
+`11111111 10000000 00000000 00000000` on 9 bitin maski ja desimaaliesityksenä `255.128.0.0`
+
+> :bulb: oktetti tarkoittaa 8 bitin ryhmää. Tietoliikenteessä ei käytetä termiä tavu, koska tavu voi olla myös lyhyempi tai pidempi. Oktetti, jossa kaikki bitit ovat 1-bittejä on desimaalukuna 255. Jos kaikki bitit ovat 0:a desimaaliarvo on 0.
 
