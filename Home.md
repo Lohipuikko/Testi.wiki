@@ -56,3 +56,7 @@ Näiden  lisäksi on myös D- ja E-luokka. Ne eivät kuitenkaan ota kantaa verkk
 D-Luokka on ryhmäosoitteita varten (multicast group). Osoitteen alkuosa (ensimmäinen oktetti) on väliltä 224 - 239.
 
 E- Luokka (Experimental) on tarkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokolia.
+
+### Luokattomat osoitteet
+Luokallisia osoitteita käyttäessä konemäärät ovat joko liian suuria tai liian pieniä. Suuret osoitesarjat ( A- ja B-luokat ) voidaan jakaan pienempiin osiin, jolloin puhutaan aliverkottamisesta (subnetting) tai pieniä osoitesarjoja voi yhdistää suuremmaksi verkoksi yliverkottamalla (supernetting).
+
