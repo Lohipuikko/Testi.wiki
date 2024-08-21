@@ -37,4 +37,4 @@ Lisäksi tarvitaan vielä erillinen fyysinen osoite, jota kutsutaan **MAC-osoitt
                                        10.66.0.3
    NetBIOS over Tcpip. . . . . . . . : Enabled
    
-   ```shell
+```shell
