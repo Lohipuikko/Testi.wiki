@@ -121,14 +121,14 @@ Lisäksi muissa kuin viimeisessä oktetissa voi käyttää 254 ja 255 arvoja.
 
 ![image](https://github.com/user-attachments/assets/e1124e62-14d6-4d9a-b17a-e655eb2da776)
 
-##Lähettäjä ja vastaanottaja samassa verkossa
+## Lähettäjä ja vastaanottaja samassa verkossa
 
 1. Verrataan omaa IP-osoitetta 192.168.253.100 ja maskia /24 toisen koneen IP-osoitteeseen 192.168.253.110 ja omaan maskiin /24
 2. Jos tuloksena on sama verkko-osa 192.168.253.0, ollaan samassa verkossa, jolloin lähettäminen onnistuu suoraan.
 3. Selvitetään ARP-kyselyllä, mikä on vastaanottavan koneen fyysinen osoite.
 4. Lähetetään viesti saatuun fyysiseen osoitteeseen 84-a9-3e-8c-24-70
 
-##Lähettäjä ja vastaanottaja eri verkoissa
+## Lähettäjä ja vastaanottaja eri verkoissa
 
 1. Verrataan omaa IP-osoitetta 192.168.253.100 ja maskia /24 toisen koneen IP-osoitteeseen 140.82.121.3 ja omaan maskiin /24.
 2. Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle reitittimelle eli ns. oletusyhdyskäytävälle.
