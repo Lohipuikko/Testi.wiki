@@ -194,5 +194,5 @@ Interface: 192.168.253.106 --- 0x12
 > :bulb: Lukujärjestelmät mahdollistavat bittikuvioiden esittämisen lyhyemmässä muodossa.
 Binääriluvut kantaluku 2, numerot 1 ja 0.
 Desimaaluvut kantaluku 10, numerot 0-9.
-Heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101`<sub>b</sub> desimaalilukuna on 2<sup>0</sup> + 2<sup>0</sup> =5
+Heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101`<sub>b</sub> desimaalilukuna on 2<sup>0</sup> + 2<sup>0</sup> = 5
 
