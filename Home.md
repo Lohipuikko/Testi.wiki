@@ -119,7 +119,7 @@ Lisäksi muissa kuin viimeisessä oktetissa voi käyttää 254 ja 255 arvoja.
 </body>
 </html>
 
-![image](https://github.com/user-attachments/assets/e1124e62-14d6-4d9a-b17a-e655eb2da776)
+![image](https://github.com/user-attachments/assets/a41de6fe-ddd4-44b1-bc62-4ba9bdac75f9)
 
 ## Lähettäjä ja vastaanottaja samassa verkossa
 
@@ -134,3 +134,6 @@ Lisäksi muissa kuin viimeisessä oktetissa voi käyttää 254 ja 255 arvoja.
 2. Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle reitittimelle eli ns. oletusyhdyskäytävälle.
 3. Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite Kysytään ARP-kyselyllä reitittimen fyysinen osoite
 4. Lähetetään paketti reitittimen ilmoittamaan fyysiseen osoitteeseen.
+
+![image](https://github.com/user-attachments/assets/52220267-dde6-443e-8be5-3f40b9a33c29)
+
