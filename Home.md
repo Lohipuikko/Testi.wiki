@@ -200,4 +200,6 @@ Kymmenjärjestelmässä lasketaan aivan samalla tavalla, esim:
 `10` <sub>x</sub> on desimaalukuna 0 x 16<sup>0</sup> + 1 x 16<sup>1</sup> = 16.
 `3C` <sub>x</sub> -> 12 x 16<sup>0</sup> + 3 x 16<sup>1</sup> = 12 + 48 = 60
 
+### MAC-osoite
 
+MAC-osoite (Media Access Control ) on Ethernet- ja langattomien verkkojen 48 bitin mittainen fyysinen osoite. 24 esimmäistä bittiä kertovat verkkokortin valmistajan ja loput ovat korttien juoksevaa sarjanumeroa. Lähiverkossa ei koskaan saa olla kahta samaa MAC-osoitetta käyttävää laitetta!
