@@ -197,6 +197,7 @@ Desimaaluvut kantaluku 10, numerot 0-9.
 Heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101`<sub>b</sub> desimaalilukuna on 2<sup>0</sup> + 2<sup>2</sup> = 5
 Kymmenjärjestelmässä lasketaan aivan samalla tavalla, esim: 
 `123` on 3 x 10<sup>0</sup> + 2 x 10<sup>1</sup> + 1 x 10<sup>100</sup> eli 3 + 20 + 100.
-`10`<sub>x</sub> on desimaalukuna 0 x 16<sub>0</sup> + 1 x 16<sub>1</sup> = 16.
+`10` <sub>x</sub> on desimaalukuna 0 x 16<sub>0</sup> + 1 x 16<sub>1</sup> = 16.
+`3C` <sub>x</sub> -> 12 x 16<sub>0</sup> + 3 x 16<sup>1</sup> = 12 + 48 = 60
 
 
