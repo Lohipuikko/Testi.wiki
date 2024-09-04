@@ -104,4 +104,19 @@ Sallitut oktetit ovat:
 
 Lisäksi muissa kuin viimeisessä oktetissa voi käyttää 254 ja 255 arvoja.
 
+<html>
+<body>
+<!--StartFragment--><span><span class="ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak" dir="ltr"><h2 style="margin-bottom: 8px; margin-top: 0px;">Laitemäärän mitoitus</h2><p style="margin-bottom: 0px; margin-top: 0px;">Konebittien määrä ratkaisee kuinka monta laitetta verkkoon mahtuu,. Jos verkkobittejä on 8 (A-luokka) koosoiteelle jää 24 bittiä. Osoitteita on silloin 2 kpl. ässä tapauksessa n. 16 miljoonaa. KOneita verkossa kuitenkin olla vain 2 - 2 kpl, koska itse verkolle varataan osoite. oinen osoite tarvitaan, kun haluataan lähettää sama viesti verkon koneille.</p><h3 style="margin-bottom: 0px; margin-top: 0px;">Verkon osoite</h3><p style="margin-bottom: 0px; margin-top: 0px;">Verkon osoitteessa kaikki bitit ovat 0-bittejä. Esim. luokan verkon verkko-osoitte on '192.168.253.0/24' Viimeinen oktetti on bin''rilukuna '00000000' ja desimaalilukuna 0.</p><h3 style="margin-bottom: 0px; margin-top: 0px;">Levitysosoite</h3><p style="margin-bottom: 0px; margin-top: 0px;">Kaikille koneille osoitetut viestit lähetetään IP-osoitteeseen, jonka koneosan kaikki bitit ovat 1-bittejä. Luokan verkossa se on '192.168.253.255/24' ,jossa viimeinen oktetti on binäärimuodossa '11111111' ja desimaaliluvussa 255. Tästä osoitteesta käytetään yleensä nimitystä <strong>broadcast-osoite</strong>. Täsmällinen termi olisi sunnattu levitysosoite (directed broadcast). Tämän lisäksi puhutaan yleislevitysosoitteesta ( broadcast address), jonka avulla lähetetään viesti kaikkien verkkojen kaikille koneille. Osoite on silloin '255.255.255.255'. Tällä osoitteella varustettuna liikennettä ei saa päästää oman organisaation ulkopuolelle.</p><p style="margin-bottom: 0px; margin-top: 0px;">Esimerkkejä seuraavassa taulukossa:</p>
+
+| IP-osoite | Verkon osoite | Suunnattu levitysosoite |
+| --- | --- | --- |
+10.66.0.62/16 | 10.66.0.0 | 10.66.255.255
+172.18.64.1/16 | 172.18.0.0 | 172.18.255.255
+192.168.253.100/24 | 192.168.253.0 | 192.168.253.255
+83.38.132.1/30 | 83.38.132.0 | 83.38.132.3
+
+<p style="margin-bottom: 0px; margin-top: 0px;">Taulukon kolmessa ensimmäisessä esimerkissä verkkoa - ja koneosan raja menee okteteittain. Viimeisessä on tehty maksimaalinen aloverkotus. Koneosaan jää ainoastaan 2 bittiä.</p><ul><li>'00' verkko-osoite 0 desimaalilukuna</li><li style="margin-top: 0px;">'00' koneosoite, 1 desimaalilukuna</li><li style="margin-top: 0px;">'10' koneosoite, 2 desimaalilukuna</li><li style="margin-top: 0px;">'11' suunnattu levitysosoite, 3 desimaalilukuna</li></ul></span></span><!--EndFragment-->
+</body>
+</html>
+
 ![image](https://github.com/user-attachments/assets/e1124e62-14d6-4d9a-b17a-e655eb2da776)
