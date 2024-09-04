@@ -186,4 +186,13 @@ Interface: 192.168.253.106 --- 0x12
 | `00001011` | 11 | B |
 | `00001100` | 12 | C |
 | `00001111` | 15 | F |
+| `00011111` | 31 | 1F |
+| `00101111` | 47 | 2F |
+| `11110000` | 240 | F0 |
+| `11111111` | 255 | FF |
+
+> :bulb: Lukujärjestelmät mahdollistavat bittikuvioiden esittämisen lyhyemmässä muodossa.
+Binääriluvut kantaluku 2, numerot 1 ja 0.
+Desimaaluvut kantaluku 10, numerot 0-9.
+Heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101`<sub>b</sub> desimaalilukuna on 2<sup>0</sup> + 2<sup>0</sup> =5
 
