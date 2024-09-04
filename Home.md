@@ -174,4 +174,16 @@ Interface: 192.168.253.106 --- 0x12
 
 ```
 
+`ff-ff-ff-ff-ff-ff` MAC-osoitteessa kaikki 48 bittiä ovat 1-bittejä. Tämä merkintä tarkoittaa kaikkia koneita. Sitä käytetään lähettäessä levitysviestejä (broadcast). MAC-osoitteissa käytetään heksadesimaalinumeroita. 8 1-bittiä on  heksadesimaalimuoddossa `ff`.
+
+| Binääriluku | Desimaaliluku | Heksadesimaaliluku |
+|---|---|---|
+| `00000000` | 0 | 0 |
+| `00000001` | 1 | 1 |
+| `00000010` | 2 | 2 |
+| `00000011` | 3 | 3 |
+| `00001010` | 10 | A |
+| `00001011` | 11 | B |
+| `00001100` | 12 | C |
+| `00001111` | 15 | F |
 
