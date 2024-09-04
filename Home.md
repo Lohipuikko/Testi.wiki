@@ -191,11 +191,12 @@ Interface: 192.168.253.106 --- 0x12
 | `11110000` | 240 | F0 |
 | `11111111` | 255 | FF |
 
-> :bulb: Lukujärjestelmät mahdollistavat bittikuvioiden esittämisen lyhyemmässä muodossa.
+Lukujärjestelmät mahdollistavat bittikuvioiden esittämisen lyhyemmässä muodossa.
 Binääriluvut kantaluku 2, numerot 1 ja 0.
 Desimaaluvut kantaluku 10, numerot 0-9.
 Heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101`<sub>b</sub> desimaalilukuna on 2<sup>0</sup> + 2<sup>2</sup> = 5
 Kymmenjärjestelmässä lasketaan aivan samalla tavalla, esim: 
 `123` on 3 x 10<sup>0</sup> + 2 x 10<sup>1</sup> + 1 x 10<sup>100</sup> eli 3 + 20 + 100.
-`10`<sub>x</sub> on desimaalukuna 0 x 16<sub>0</sup> + 1 x 16<sub>1</sup> = 16
+`10`<sub>x</sub> on desimaalukuna 0 x 16<sub>0</sup> + 1 x 16<sub>1</sup> = 16.
+
 
