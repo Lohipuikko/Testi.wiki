@@ -103,3 +103,5 @@ Sallitut oktetit ovat:
 * 252
 
 Lisäksi muissa kuin viimeisessä oktetissa voi käyttää 254 ja 255 arvoja.
+
+![image](https://github.com/user-attachments/assets/e1124e62-14d6-4d9a-b17a-e655eb2da776)
