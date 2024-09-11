@@ -58,3 +58,5 @@ Porttinumeroita voi tarkastella komennolla `netstat. Se kertoo, mitä soketteja 
 
 ![Soketit Piirros drawio](https://github.com/user-attachments/assets/40f85dd0-5f78-465f-ad48-dfaf3dedb8b1)
 
+Työaseman täytyy tietää palvelimen IP-osoite ja palvelinohjelman käyttämä kuljetusprotokolla (TCP tai UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, että portiksi valitaan jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa yli 10 000.
+
