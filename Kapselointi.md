@@ -27,7 +27,7 @@ Kuvassa näkyy kapseloinnin periaate. Ethernet-kehys kuljettaa sisällään IP-p
 Esim.
 - Websovellusten porttinumero on 80.
 - SQL Serverin on 1433.
-Asiakasohjelma, kuten selain käyttää dynaamisia porttinumeroita, eli jotain vapaata numeroa, joka ei ole käytössä. Kun selain muodostaa yhteyden web-palvelimeen sen IP-osoitteen ja TCP-numeroon `80` perusteella. Samalla se ilmoittaa oman IP-osoitteensa IP-datagrammissa ja sen portun numeron, johon haluaa ladatun sivun TCP-segmentin lähettäjän porttunumeron avulla.
+Asiakasohjelma, kuten selain käyttää dynaamisia porttinumeroita, eli jotain vapaata numeroa, joka ei ole käytössä. Kun selain muodostaa yhteyden web-palvelimeen sen IP-osoitteen ja TCP-numeroon `80` perusteella. Samalla se ilmoittaa oman IP-osoitteensa IP-datagrammissa ja sen portin numeron, johon haluaa ladatun sivun TCP-segmentin lähettäjän porttunumeron avulla.
 
 Porttinumeroita voi tarkastella komennolla `netstat. Se kertoo, mitä soketteja on käytössä. Palvelimen portit eli ns. kuuntelevat portit voi selvittää komennolla `netstat -a`
 
