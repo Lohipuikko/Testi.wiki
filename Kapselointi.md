@@ -54,5 +54,7 @@ Porttinumeroita voi tarkastella komennolla `netstat. Se kertoo, mitä soketteja 
 - Jos tilanne on `CLOSE_WAIT` niin yhteyden aloittaja on ilmoittanut katkaisevansa yhteyden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta.
 - Jos tilanne on `LISTENING` niin se kertoo, että koneessa on palvelinsovellus, joka käyttää porttia ja ottaa vastaan yhteyksiä ulkopuolelta.
 
+## Esimerkki piirros soketeista
 
-![Soketit Piirros drawio](https://github.com/user-attachments/assets/73112b27-bc29-44ed-a64c-064b6a7e30bb)
+![Soketit Piirros drawio](https://github.com/user-attachments/assets/40f85dd0-5f78-465f-ad48-dfaf3dedb8b1)
+
