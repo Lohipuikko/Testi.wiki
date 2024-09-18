@@ -111,3 +111,6 @@ exit            - exit the program
 
 ```
 `nslookup www.raseko.fi 8.8.8.8` komennolla kysytään rasekon web-palveliminen tietoja Googlen DNS-palvelimelta `8.8.8.8`.
+
+![DNSForward](https://github.com/user-attachments/assets/69d7a26e-1842-4c39-8119-8ae56ee6b298)
+
