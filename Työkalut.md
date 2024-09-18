@@ -114,3 +114,4 @@ exit            - exit the program
 
 ![DNSForward](https://github.com/user-attachments/assets/69d7a26e-1842-4c39-8119-8ae56ee6b298)
 
+Koneen asetuksissa on määritelty käytettävissä olevat DNS-palvelimet. Yleensä ne ovat AD-Intergroidut oman sisäverkon / DNS organisaation DNS-palvelimet. Niiden tehtävänä on vastata oman organisaation koneita koskeviin kyselyihin. Jos kysytään ulkopuolisten (internetissä olevien) koneiden osoitteita, kysely ohjataan oman operaattorin DNS-palvelimille. Niiden välimuistista tieto löytyy suurella todennäköisyydellä. Jos tietoa ei saada kysytään osoitetta juuritason palvelimilta. 
